@@ -1,0 +1,6 @@
+{
+  "name": "AI Scam Shield",
+  "description": "India's Smart Anti-Fraud Protection App detecting digital scams, fake calls, SMS, UPI fraud, and phishing using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
